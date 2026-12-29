@@ -1,13 +1,10 @@
 
 <!-- ================= BANNER ================= -->
 
-
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Bhanureddi20/Bhanureddi20/main/assets/github-banner.png"
-    alt="Bhanu Prasad - Java Full Stack Developer"
-    width="100%"
-  />
+  <img src="./assets/github-banner.png"
+       alt="Bhanu Prasad - Java Full Stack Developer"
+       width="100%" />
 </p>
 
 
