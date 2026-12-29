@@ -1,5 +1,13 @@
 
-<h1 align="center">👋 Hi, I'm Bhanu Prasad</h1>
+<!-- ================= BANNER ================= -->
+
+<p align="center">
+  <img src="./assets/github-banner.png" width="100%" alt="Bhanu Prasad - Java Full Stack Developer"/>
+</p>
+
+<h1 align="center">
+  👋 Hi, I'm <span>Bhanu Prasad</span>
+</h1>
 
 <h3 align="center">
   🚀 Java Full Stack Developer | AI & Data Science Graduate
@@ -10,16 +18,22 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-0EA5E9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Learning-Spring%20Boot-22C55E?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Location-India-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/FOCUS-Full%20Stack%20Development-0284C7?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/LEARNING-Spring%20Boot-16A34A?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/LOCATION-India-2563EB?style=for-the-badge&labelColor=0D1117"/>
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:075985,100:06B6D4&height=3&section=header"/>
+</p>
 
-## 👨‍💻 About Me
+<!-- ================= ABOUT ME ================= -->
 
-<img align="right" alt="Coding" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<h2 align="center">👨‍💻 ABOUT ME</h2>
+
+<table>
+<tr>
+<td width="65%">
 
 - 🎓 B.Tech Graduate in Artificial Intelligence & Data Science.
 - 💻 Passionate about Java Full Stack Development.
@@ -28,162 +42,215 @@
 - 🤝 Interested in collaborating on software development projects.
 - 🎯 Goal: Become a skilled Software Developer.
 
-<br clear="right"/>
-
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,python" />
-</p>
-
-### 🎨 Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,maven" />
-</p>
-
-### 🗄️ Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### 🔧 Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">🏥 MediAssist</h3>
-<p align="center">
-Healthcare Appointment & Patient Management System
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-</p>
-<p align="center">
-<a href="https://github.com/Bhanureddi20/MediAssist">
-<img src="https://img.shields.io/badge/View_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
 </td>
+<td width="35%" align="center">
 
-<td width="50%">
-<h3 align="center">🔎 Findora</h3>
-<p align="center">
-Lost and Found Management System
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-</p>
-<p align="center">
-<a href="https://github.com/Bhanureddi20">
-<img src="https://img.shields.io/badge/View_Projects-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-</td>
-</tr>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding animation"/>
 
-<tr>
-<td width="50%">
-<h3 align="center">📋 TaskFlow</h3>
-<p align="center">
-React-Based Task Management Application
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-</p>
-<p align="center">
-<a href="https://github.com/Bhanureddi20/TaskFlow">
-<img src="https://img.shields.io/badge/View_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-</td>
-
-<td width="50%">
-<h3 align="center">📊 AgileTrack</h3>
-<p align="center">
-Project Management Application
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/Development-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Project-Management-8B5CF6?style=flat-square"/>
-</p>
-<p align="center">
-<a href="https://github.com/Bhanureddi20/AgileTrack">
-<img src="https://img.shields.io/badge/View_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
 </td>
 </tr>
 </table>
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ================= TECH STACK ================= -->
+
+<h2 align="center">⚡ TECH STACK & TECHNOLOGIES</h2>
+
+<h3 align="center">💻 Programming Languages</h3>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Bhanureddi20&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF&border_color=1E40AF"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Bhanureddi20&theme=tokyonight&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&border=1E40AF"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
+<h3 align="center">🎨 Frontend Development</h3>
+
 <p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhanureddi20&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF&border_color=1E40AF"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+</p>
+
+<h3 align="center">⚙️ Backend Development</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Core_Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/JDBC-007396?style=for-the-badge"/>
+</p>
+
+<h3 align="center">🗄️ Database</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+<h3 align="center">🔧 Tools & Technologies</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
 </p>
 
 ---
 
-## 🏆 GitHub Achievements
+<!-- ================= PROJECTS ================= -->
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+<h3>🏥 MediAssist</h3>
+
+<p>Healthcare Appointment & Patient Management System</p>
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+
+<br/><br/>
+
+<a href="https://github.com/Bhanureddi20/MediAssist">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>🔎 Findora</h3>
+
+<p>Lost and Found Management System</p>
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://github.com/Bhanureddi20">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+<h3>📋 TaskFlow</h3>
+
+<p>React-Based Task Management Application</p>
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://github.com/Bhanureddi20/TaskFlow">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>📊 AgileTrack</h3>
+
+<p>Project Management Application</p>
+
+<img src="https://img.shields.io/badge/Project_Management-0078D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Development-8B5CF6?style=flat-square"/>
+
+<br/><br/>
+
+<a href="https://github.com/Bhanureddi20/AgileTrack">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Bhanureddi20&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=1"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Bhanureddi20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=Bhanureddi20&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
+</p>
+
+<h3 align="center">📈 Most Used Languages</h3>
+
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhanureddi20&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"/>
 </p>
 
 ---
 
-## 🤝 Connect With Me
+<!-- ================= TROPHIES ================= -->
+
+<h2 align="center">🏆 GITHUB ACHIEVEMENTS</h2>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Bhanureddi20&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+</p>
+
+---
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+<h2 align="center">🐍 CONTRIBUTION GRAPH</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Bhanureddi20/Bhanureddi20/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+</p>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+<h2 align="center">🤝 CONNECT WITH ME</h2>
 
 <p align="center">
   <a href="https://linkedin.com/in/bhanu-prasad-reddi-387583284">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://bhanureddi20.github.io/bhanu-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
+
   <a href="https://github.com/Bhanureddi20">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://bhanureddi20.github.io/bhanu-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-VISIT-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-<h3 align="center">
-  💙 Dream • Code • Build 🚀
-</h3>
+<!-- ================= FOOTER ================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=120&section=footer"/>
+</p>
+
+<h2 align="center">
+  💙 DREAM • CODE • BUILD 🚀
+</h2>
 
 <p align="center">
   <i>Turning Ideas into Reality, One Line of Code at a Time.</i>
