@@ -206,15 +206,14 @@
 
 ---
 
+
 <h2 align="center">🏆 GITHUB ACHIEVEMENTS</h2>
 
 <p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=Bhanureddi20&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1"
-    alt="GitHub Profile Trophies"
-    width="100%"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=Bhanureddi20&show_icons=true&theme=algolia&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Bhanureddi20&theme=algolia&hide_border=true" height="165" />
 </p>
+
 
 ---
 
