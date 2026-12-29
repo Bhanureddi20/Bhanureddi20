@@ -204,10 +204,16 @@
 
 <!-- ================= TROPHIES ================= -->
 
+---
+
 <h2 align="center">🏆 GITHUB ACHIEVEMENTS</h2>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Bhanureddi20&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=Bhanureddi20&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1"
+    alt="GitHub Profile Trophies"
+    width="100%"
+  />
 </p>
 
 ---
