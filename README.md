@@ -1,11 +1,17 @@
 
 <!-- ================= BANNER ================= -->
 
+
+<h1 align="center">👋 Hi, I'm Bhanu Prasad</h1>
+
+<h3 align="center">
+  🚀 Java Full Stack Developer | AI & Data Science Graduate
+</h3>
+
 <p align="center">
-  <img src="./assets/github-banner.png"
-       alt="Bhanu Prasad - Java Full Stack Developer"
-       width="100%" />
+  Java • Spring Boot • React • MySQL • JavaScript
 </p>
+
 
 
 <h1 align="center">
