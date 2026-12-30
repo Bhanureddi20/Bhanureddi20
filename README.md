@@ -199,16 +199,15 @@
 
 ---
 
-<!-- ===================================================== -->
-<!--                   GITHUB ANALYTICS                    -->
-<!-- ===================================================== -->
+
+<!-- ================= GITHUB ANALYTICS ================= -->
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <p align="center">
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Bhanureddi20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"
+    src="https://github-stats-extended.vercel.app/api?username=Bhanureddi20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"
     alt="GitHub Statistics"
   />
   <img
@@ -223,12 +222,13 @@
 <p align="center">
   <img
     width="55%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhanureddi20&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bhanureddi20&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"
     alt="Most Used Languages"
   />
 </p>
 
 ---
+
 
 <!-- ===================================================== -->
 <!--                 CONTRIBUTION SNAKE                    -->
