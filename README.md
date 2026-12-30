@@ -20,6 +20,14 @@
   />
 </p>
 
+<!-- PROFILE VISITOR COUNTER -->
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=Bhanureddi20&label=PROFILE+VIEWS&color=0EA5E9&style=for-the-badge"
+    alt="Profile views"
+  />
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/FOCUS-Full%20Stack%20Development-0284C7?style=for-the-badge&labelColor=0D1117"/>
   <img src="https://img.shields.io/badge/LEARNING-Spring%20Boot-16A34A?style=for-the-badge&labelColor=0D1117"/>
@@ -42,13 +50,16 @@
 
 - 👋 Hi, I'm **Bhanu Prasad**.
 - 🎓 B.Tech Graduate in Artificial Intelligence & Data Science.
-- 💻 Passionate about Java Full Stack Development.
-- 🌱 Improving my Spring Boot and React skills.
-- 🚀 Interested in building real-world applications.
+- 💻 Aspiring Java Full Stack Developer.
+- ☕ Skilled in Core Java, OOP, and SQL fundamentals.
+- ⚙️ Working with Spring Boot, REST APIs, and MySQL.
+- 🎨 Building responsive interfaces using HTML, CSS, Bootstrap, and React.
+- 🚀 Developed projects including MediAssist, Findora, and TaskFlow.
 - 🤝 Open to collaborating on software development projects.
-- 🎯 Goal: Become a skilled Software Developer.
+- 🎯 Goal: Build scalable software applications and grow as a developer.
 
 </td>
+
 <td width="40%" align="center">
 
 <img
@@ -114,9 +125,8 @@
 ---
 
 <!-- ===================================================== -->
-<!--                      PROJECTS                         -->
+<!--                   FEATURED PROJECTS                    -->
 <!-- ===================================================== -->
-
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
@@ -222,9 +232,9 @@ and development workflow organization.
 
 ---
 
-
-
-<!-- ================= GITHUB ANALYTICS ================= -->
+<!-- ===================================================== -->
+<!--                  GITHUB ANALYTICS                     -->
+<!-- ===================================================== -->
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
@@ -253,7 +263,6 @@ and development workflow organization.
 
 ---
 
-
 <!-- ===================================================== -->
 <!--                 CONTRIBUTION SNAKE                    -->
 <!-- ===================================================== -->
@@ -277,6 +286,11 @@ and development workflow organization.
 <h2 align="center">🤝 CONNECT WITH ME</h2>
 
 <p align="center">
+
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+
   <a href="https://linkedin.com/in/bhanu-prasad-reddi-387583284">
     <img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -288,6 +302,11 @@ and development workflow organization.
   <a href="https://bhanureddi20.github.io/bhanu-portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-VISIT-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
+
+</p>
+
+<p align="center">
+  💼 <b>Open to Java Full Stack Developer Opportunities</b>
 </p>
 
 <p align="center">
