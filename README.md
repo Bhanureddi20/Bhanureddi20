@@ -117,6 +117,7 @@
 <!--                      PROJECTS                         -->
 <!-- ===================================================== -->
 
+
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <table>
@@ -128,33 +129,43 @@
 <p><b>Healthcare Appointment & Patient Management System</b></p>
 
 <p>
-  A full-stack healthcare application that helps patients
-  manage appointments, medical records, and doctor interactions.
+A full-stack healthcare application for managing patient appointments,
+medical records, doctor interactions, and healthcare information.
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-</p>
-
-<a href="https://github.com/Bhanureddi20/MediAssist">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<h3>🔎 Findora</h3>
-
-<p>Lost and Found Management System</p>
-
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+</p>
 
-<br/><br/>
+<a href="https://github.com/Bhanureddi20/MediAssist">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>🔎 Findora</h3>
+
+<p><b>Lost and Found Management System</b></p>
+
+<p>
+A web application for reporting lost and found items,
+searching listings, and managing item claims and returns.
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+</p>
 
 <a href="https://github.com/Bhanureddi20">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -165,16 +176,22 @@
 
 <h3>📋 TaskFlow</h3>
 
-<p>React-Based Task Management Application</p>
+<p><b>React-Based Task Management Application</b></p>
 
+<p>
+A task management application to create, update, delete,
+search, and filter tasks based on priority and status.
+</p>
+
+<p>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-
-<br/><br/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
+</p>
 
 <a href="https://github.com/Bhanureddi20/TaskFlow">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -183,15 +200,20 @@
 
 <h3>📊 AgileTrack</h3>
 
-<p>Project Management Application</p>
+<p><b>Project Management Application</b></p>
 
+<p>
+A software project focused on project management
+and development workflow organization.
+</p>
+
+<p>
 <img src="https://img.shields.io/badge/Project_Management-0078D4?style=flat-square"/>
 <img src="https://img.shields.io/badge/Development-8B5CF6?style=flat-square"/>
-
-<br/><br/>
+</p>
 
 <a href="https://github.com/Bhanureddi20/AgileTrack">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -199,6 +221,7 @@
 </table>
 
 ---
+
 
 
 <!-- ================= GITHUB ANALYTICS ================= -->
