@@ -174,8 +174,8 @@ searching listings, and managing item claims and returns.
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 </p>
 
-<a href="https://github.com/Bhanureddi20">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/Bhanureddi20/Findro--Lost-And-Found">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
