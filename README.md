@@ -1,29 +1,23 @@
 
-<!-- ================= BANNER ================= -->
+<!-- ===================================================== -->
+<!--                 BHANU PRASAD PROFILE                  -->
+<!-- ===================================================== -->
 
-
-<h1 align="center">👋 Hi, I'm Bhanu Prasad</h1>
-
-<h3 align="center">
-  🚀 Java Full Stack Developer | AI & Data Science Graduate
-</h3>
-
+<!-- ANIMATED HEADER -->
 <p align="center">
-  Java • Spring Boot • React • MySQL • JavaScript
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:075985,100:06B6D4&text=Bhanu%20Prasad&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descSize=20&animation=fadeIn"
+    width="100%"
+    alt="Bhanu Prasad - Java Full Stack Developer"
+  />
 </p>
 
-
-
-<h1 align="center">
-  👋 Hi, I'm <span>Bhanu Prasad</span>
-</h1>
-
-<h3 align="center">
-  🚀 Java Full Stack Developer | AI & Data Science Graduate
-</h3>
-
+<!-- TYPING INTRODUCTION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL;Building+Real+World+Applications;Dream+%E2%80%A2+Code+%E2%80%A2+Build" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL;Building+Real+World+Applications;Dream+%E2%80%A2+Code+%E2%80%A2+Build"
+    alt="Typing SVG"
+  />
 </p>
 
 <p align="center">
@@ -33,28 +27,35 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:075985,100:06B6D4&height=3&section=header"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:075985,100:06B6D4&height=3&section=header" width="100%"/>
 </p>
 
-<!-- ================= ABOUT ME ================= -->
+<!-- ===================================================== -->
+<!--                      ABOUT ME                         -->
+<!-- ===================================================== -->
 
 <h2 align="center">👨‍💻 ABOUT ME</h2>
 
 <table>
 <tr>
-<td width="65%">
+<td width="60%">
 
+- 👋 Hi, I'm **Bhanu Prasad**.
 - 🎓 B.Tech Graduate in Artificial Intelligence & Data Science.
 - 💻 Passionate about Java Full Stack Development.
-- 🌱 Currently improving my Spring Boot and React skills.
-- 🚀 Building real-world web applications.
-- 🤝 Interested in collaborating on software development projects.
+- 🌱 Improving my Spring Boot and React skills.
+- 🚀 Interested in building real-world applications.
+- 🤝 Open to collaborating on software development projects.
 - 🎯 Goal: Become a skilled Software Developer.
 
 </td>
-<td width="35%" align="center">
+<td width="40%" align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding animation"/>
+<img
+  src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+  width="280"
+  alt="Developer coding animation"
+/>
 
 </td>
 </tr>
@@ -62,7 +63,9 @@
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+<!-- ===================================================== -->
+<!--                    TECH STACK                         -->
+<!-- ===================================================== -->
 
 <h2 align="center">⚡ TECH STACK & TECHNOLOGIES</h2>
 
@@ -98,7 +101,7 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-<h3 align="center">🔧 Tools & Technologies</h3>
+<h3 align="center">🛠️ Tools & Technologies</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -110,7 +113,9 @@
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+<!-- ===================================================== -->
+<!--                      PROJECTS                         -->
+<!-- ===================================================== -->
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
@@ -130,7 +135,7 @@
 <br/><br/>
 
 <a href="https://github.com/Bhanureddi20/MediAssist">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -148,7 +153,7 @@
 <br/><br/>
 
 <a href="https://github.com/Bhanureddi20">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -168,7 +173,7 @@
 <br/><br/>
 
 <a href="https://github.com/Bhanureddi20/TaskFlow">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -185,7 +190,7 @@
 <br/><br/>
 
 <a href="https://github.com/Bhanureddi20/AgileTrack">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -194,49 +199,56 @@
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+<!-- ===================================================== -->
+<!--                   GITHUB ANALYTICS                    -->
+<!-- ===================================================== -->
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Bhanureddi20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=Bhanureddi20&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=Bhanureddi20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"
+    alt="GitHub Statistics"
+  />
+  <img
+    width="49%"
+    src="https://streak-stats.demolab.com?user=Bhanureddi20&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"
+    alt="GitHub Streak"
+  />
 </p>
 
-<h3 align="center">📈 Most Used Languages</h3>
+<h3 align="center">📈 MOST USED LANGUAGES</h3>
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhanureddi20&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"/>
+  <img
+    width="55%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhanureddi20&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
 
-<!-- ================= TROPHIES ================= -->
-
----
-
-
-<h2 align="center">🏆 GITHUB ACHIEVEMENTS</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bhanureddi20&show_icons=true&theme=algolia&hide_border=true" height="165" />
-  <img src="https://streak-stats.demolab.com?user=Bhanureddi20&theme=algolia&hide_border=true" height="165" />
-</p>
-
-
----
-
-<!-- ================= CONTRIBUTION GRAPH ================= -->
+<!-- ===================================================== -->
+<!--                 CONTRIBUTION SNAKE                    -->
+<!-- ===================================================== -->
 
 <h2 align="center">🐍 CONTRIBUTION GRAPH</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Bhanureddi20/Bhanureddi20/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+  <img
+    src="https://raw.githubusercontent.com/Bhanureddi20/Bhanureddi20/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </p>
 
 ---
 
-<!-- ================= CONNECT ================= -->
+<!-- ===================================================== -->
+<!--                    CONNECT WITH ME                    -->
+<!-- ===================================================== -->
 
 <h2 align="center">🤝 CONNECT WITH ME</h2>
 
@@ -254,17 +266,25 @@
   </a>
 </p>
 
----
-
-<!-- ================= FOOTER ================= -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=120&section=footer"/>
+  📧 <b>Let's connect and build something amazing!</b>
 </p>
 
-<h2 align="center">
-  💙 DREAM • CODE • BUILD 🚀
-</h2>
+---
+
+<!-- ===================================================== -->
+<!--                       FOOTER                          -->
+<!-- ===================================================== -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=120&section=footer"
+    width="100%"
+    alt="Profile footer"
+  />
+</p>
+
+<h2 align="center">💙 DREAM • CODE • BUILD 🚀</h2>
 
 <p align="center">
   <i>Turning Ideas into Reality, One Line of Code at a Time.</i>
