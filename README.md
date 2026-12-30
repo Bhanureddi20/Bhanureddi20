@@ -125,22 +125,23 @@
 
 <h3>🏥 MediAssist</h3>
 
-<p>Healthcare Appointment & Patient Management System</p>
+<p><b>Healthcare Appointment & Patient Management System</b></p>
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<p>
+  A full-stack healthcare application that helps patients
+  manage appointments, medical records, and doctor interactions.
+</p>
 
-<br/><br/>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+</p>
 
 <a href="https://github.com/Bhanureddi20/MediAssist">
   <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-</td>
-
-<td width="50%" align="center">
 
 <h3>🔎 Findora</h3>
 
